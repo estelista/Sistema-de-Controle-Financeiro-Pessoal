@@ -2,7 +2,7 @@ import argparse
 
 from financeiro.composicao import montar_sistema
 from financeiro.entrada.cenario import executar_cenario
-from financeiro.entrada.menu import Menu
+from financeiro.entrada.menu import Menu 
 
 
 def ler_argumentos(argumentos: list[str] | None = None) -> argparse.Namespace:

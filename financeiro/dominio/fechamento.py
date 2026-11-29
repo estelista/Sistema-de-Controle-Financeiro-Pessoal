@@ -5,7 +5,7 @@ from financeiro.dominio.lancamento import Lancamento
 from financeiro.dominio.periodo import validar_periodo
 
 
-class StatusFechamento(Enum):
+class StatusFechamento(Enum): 
     ABERTO = "aberto"
     FECHADO = "fechado"
 

@@ -612,6 +612,7 @@ normalização de acentos, porque os extratos vêm com e sem acento
   primeiro lançamento que nenhuma regra reconhece. Há um teste para isso e o
   erro diz o que falta.
 
+
 ## Dívidas conhecidas
 
 - **Dinheiro em `float`.** Coluna `REAL` no SQLite e `float` no domínio. O

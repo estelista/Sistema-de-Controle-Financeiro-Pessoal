@@ -612,16 +612,6 @@ normalização de acentos, porque os extratos vêm com e sem acento
   primeiro lançamento que nenhuma regra reconhece. Há um teste para isso e o
   erro diz o que falta.
 
-### Fontes pesquisadas
-
-- Capítulo 23 do material da disciplina, "Bônus: padrões que ficaram de fora":
-  <https://eduardo-da-silva.github.io/poo2/modulo6/capitulo23/>
-- Refactoring.Guru, Chain of Responsibility:
-  <https://refactoring.guru/pt-br/design-patterns/chain-of-responsibility>
-- GAMMA, E.; HELM, R.; JOHNSON, R.; VLISSIDES, J. *Padrões de Projeto:
-  soluções reutilizáveis de software orientado a objetos*. Porto Alegre:
-  Bookman, 2000.
-
 ## Dívidas conhecidas
 
 - **Dinheiro em `float`.** Coluna `REAL` no SQLite e `float` no domínio. O
